@@ -19,7 +19,7 @@ Execute the standalone pipeline script.
 ```bash
 python solution.py
 ```
-This script handles its own dataset downloading, sets up CUDA support if available autonomously, conducts three distinct 30-epoch experiments, generates empirical graphs, and exports a final analysis Markdown report.
+This script handles its own dataset downloading, sets up CUDA support if available autonomously, conducts three distinct 60-epoch experiments, generates empirical graphs, and exports a final analysis Markdown report.
 
 ## Expected Outputs
 Upon successful inference, the pipeline structurally populates the working directory with:
